@@ -1,0 +1,22 @@
+# Core data science
+pandas==2.2.2
+numpy==1.26.4
+matplotlib==3.8.4
+seaborn==0.13.2
+scipy==1.13.0
+
+# Jupyter
+jupyterlab==4.2.0
+ipykernel==6.29.4
+notebook==7.1.3
+
+# Statistics & analysis
+statsmodels==0.14.2
+scikit-learn==1.4.2
+
+# Dashboard (Bonus Task)
+streamlit==1.35.0
+plotly==5.22.0
+
+# Utilities
+python-dotenv==1.0.1

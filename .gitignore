@@ -1,5 +1,5 @@
 # Data files - never commit raw or cleaned CSVs
-data/
+data/*.csv
 *.csv
 
 # Jupyter

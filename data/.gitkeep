@@ -1,0 +1,2 @@
+# Keep the data/ directory tracked by git without committing CSV files.
+# Add raw and cleaned CSVs here locally — they are gitignored.
