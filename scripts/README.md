@@ -2,8 +2,8 @@
 
 Reusable Python scripts for data processing and automation.
 
-| Script | Description |
-|--------|-------------|
+| Script          | Description                                  |
+| --------------- | -------------------------------------------- |
 | _(to be added)_ | Data cleaning helpers, fetch utilities, etc. |
 
 ## Usage
